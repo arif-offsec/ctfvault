@@ -112,6 +112,7 @@ No list like this can stay perfectly current — CTF sites appear and disappear 
 - **[Webhacking.kr](https://webhacking.kr/)** — Long-running Korean platform: PHP flaws, SQLi, client-side bypasses.
 - **[Lord of SQLi](https://los.rubiya.kr/)** — Dedicated entirely to SQL injection filter bypasses and logic flaws.
 - **[APIsec University](https://au.apisec.ai/api-tools-and-resources)** — API security tools & resources.
+- **[Ratchet Station](https://ratchetstation.dev/)** — Open-source vulnerable web app with an always-on live target covering OWASP Top 10 (2025) categories. Each captured flag is patched before the next version ships; also runs locally with Docker.
 
 #### 🔴 Advanced
 - **[OWASP crAPI](https://github.com/OWASP/crAPI)** — API1–API10 vulnerabilities, authorization and business-logic flaws in a realistic API.
